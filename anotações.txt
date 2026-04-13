@@ -1,0 +1,28 @@
+objeto instanciado ocupa espaço na memória - um objeto que recebe outro ocupam o mesmo espaço 
+
+
+garbage collector -> quando um espaço não é mais utilizado (referencia) e é apagado
+
+lista[contador++]=pet -> incremento pós-fixado - incrementa depois da atribuição
+
+static -> deixa a variável "global" - faz ela ser atributo da classe e não do objeto
+
+
+----------------------------------
+
+ALOCAÇÃO DE MEMÓRIA
+
+Produto p1 = new produto();
+NEW -> alocação dinâmica de memoria
+PRODUTO() -> chamada de construtor
+
+int x -> alocação de memoria estática - reserva de memoria na compilação, diferente da criação de objeto (dinâmica) que reserva memoria na execução do código
+
+
+*espaço de memoria na compilação não pode ser liberado
+
+objetos ficam na memória PILHA e no momento da execução são alocados na memória HEAP(livre)
+
+
+METODOS DE CLASSE: static - usa a classe pra acessar o metodo
+METODOS DE INSTANCIA: quando vc precisa criar um objeto pra conseguir usar o metodo
